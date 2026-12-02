@@ -267,14 +267,18 @@ const MLBL = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Ags","Sep","Okt","Nov",
 
 // Tabel tab-separated (header + baris) -> [[YYYYMM, retail, inbound, tapInCost], ...]
 function parseTable(text){
+  const split = l => l.trim().split(/[\t ;]+/);      // pemisah: TAB, spasi, atau titik-koma
   const lines = text.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#'));
-  const head = lines.shift().split('\t').map(h => h.trim().toLowerCase());
+  const head = split(lines.shift()).map(h => h.toLowerCase());
   const ix = {p: head.indexOf('period'), r: head.indexOf('retail'), i: head.indexOf('inbound'), c: head.indexOf('tap_in_cost')};
+  if(Object.values(ix).some(v => v < 0)) console.warn('Header data tidak lengkap. Wajib: period, retail, inbound, tap_in_cost');
   const num = v => { const n = parseFloat(String(v).replace(',', '.')); return isFinite(n) ? n : null; };
   return lines.map(l => {
-    const c = l.split('\t');
-    const d = c[ix.p].trim();                       // YYYY-MM (atau YYYY-MM-DD)
-    return [parseInt(d.slice(0,4),10)*100 + parseInt(d.slice(5,7),10), num(c[ix.r]), num(c[ix.i]), num(c[ix.c])];
+    const c = split(l);
+    const d = c[ix.p] || '';                         // YYYY-MM (atau YYYY-MM-DD)
+    const row = [parseInt(d.slice(0,4),10)*100 + parseInt(d.slice(5,7),10), num(c[ix.r]), num(c[ix.i]), num(c[ix.c])];
+    if(row.slice(1).some(v => v == null)) console.warn('Baris data tidak terbaca:', l);
+    return row;
   });
 }
 const RB_TARGET = parseTable(DATA_TARGET);
