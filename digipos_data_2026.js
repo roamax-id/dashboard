@@ -24,7 +24,7 @@
    Ganti bulan: ubah META, kosongkan DATA_2026, lalu isi data_2025.js
    dengan data bulan yang sama tahun lalu (format kolom sama).
    ===================================================================== */
-const META = { year: 2026, month: 11 };   // bulan berjalan. Pembanding = tahun sebelumnya
+const META = { year: 2026, month: 12 };   // bulan berjalan. Pembanding = tahun sebelumnya
 
 const DATA_2026 = `
 event_date	kode_cluster	subs	trx	rev
