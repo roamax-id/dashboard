@@ -56,6 +56,7 @@ date	rev_total	rev_pack	rev_payu
 2026-12-05	3.22	2.84	0.38
 2026-12-06	3.18	2.79	0.38
 2026-12-07	3.32	2.93	0.39
+2026-12-08	3.17	2.78	0.39
 `;
 
 const DATA_MTD = `
@@ -66,20 +67,20 @@ date	rev_halo_pack	rev_halo_payu	rev_simpati_pack	rev_simpati_payu	rev_byu_pack	
 
 const DATA_MTD_REV = `
 date	dimensi	nama	rev
-2025-12-07	Channel	MyTelkomsel	13.27
-2025-12-07	Channel	DigiPOS	3.12
-2025-12-07	Channel	Others	3.13
-2025-12-07	Country	Saudi Arabia	7.40
-2025-12-07	Country	Malaysia	3.04
-2025-12-07	Country	China	2.14
-2025-12-07	Country	Singapore	2.55
-2025-12-07	Country	Japan	1.61
-2026-12-07	Channel	MyTelkomsel	13.79
-2026-12-07	Channel	DigiPOS	3.20
-2026-12-07	Channel	Others	2.97
-2026-12-07	Country	Saudi Arabia	6.97
-2026-12-07	Country	Malaysia	2.92
-2026-12-07	Country	China	2.47
-2026-12-07	Country	Singapore	2.07
-2026-12-07	Country	Japan	1.28
+2025-12-08	Channel	MyTelkomsel	15.27
+2025-12-08	Channel	DigiPOS	3.58
+2025-12-08	Channel	Others	3.62
+2025-12-08	Country	Saudi Arabia	8.49
+2025-12-08	Country	Malaysia	3.52
+2025-12-08	Country	China	2.49
+2025-12-08	Country	Singapore	2.88
+2025-12-08	Country	Japan	1.86
+2026-12-08	Channel	MyTelkomsel	15.72
+2026-12-08	Channel	DigiPOS	3.62
+2026-12-08	Channel	Others	3.35
+2026-12-08	Country	Saudi Arabia	7.88
+2026-12-08	Country	Malaysia	3.37
+2026-12-08	Country	China	2.81
+2026-12-08	Country	Singapore	2.35
+2026-12-08	Country	Japan	1.48
 `;
