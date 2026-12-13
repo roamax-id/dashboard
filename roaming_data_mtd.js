@@ -64,8 +64,8 @@ date	rev_total	rev_pack	rev_payu
 
 const DATA_MTD = `
 date	rev_halo_pack	rev_halo_payu	rev_simpati_pack	rev_simpati_payu	rev_byu_pack	rev_byu_payu	user_total	user_pack	user_payu	arpu_total	arpu_pack	arpu_payu	ticket_total	ticket_halo	ticket_simpati	ticket_byU	traveler	active_roamer	active_package
-2025-12-11	8.35	2.88	23.10	3.58	0.37	0.01	236.35	138.74	137.68	160.44	226.70	46.97	207.69	216.10	204.42	236.01	282.22	138.86	107.45
-2026-12-11	8.130	2.330	23.580	2.020	0.520	0.010	199.930	138.030	91.340	180.350	229.730	47.600	211.070	211.380	212.120	169.390	266.540	135.790	107.840
+2025-12-11	8.35	2.88	23.10	3.58	0.37	0.01	236.35	138.74	137.68	160.44	226.70	46.97	207.69	216.10	204.42	236.01	311.10	153.37	118.58
+2026-12-11	8.130	2.330	23.580	2.020	0.520	0.010	199.930	138.030	91.340	180.350	229.730	47.600	211.070	211.380	212.120	169.390	291.710	149.830	118.840
 `;
 
 const DATA_MTD_REV = `
