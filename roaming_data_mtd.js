@@ -62,30 +62,31 @@ date	rev_total	rev_pack	rev_payu
 2026-12-11	3.35	2.95	0.40
 2026-12-12	3.46	3.06	0.40
 2026-12-13	3.46	3.07	0.39
+2026-12-14	3.84	3.39	0.45
 `;
 
 const DATA_MTD = `
 date	rev_halo_pack	rev_halo_payu	rev_simpati_pack	rev_simpati_payu	rev_byu_pack	rev_byu_payu	user_total	user_pack	user_payu	arpu_total	arpu_pack	arpu_payu	ticket_total	ticket_halo	ticket_simpati	ticket_byU	traveler	active_roamer	active_package
-2025-12-13	10.27	3.45	27.33	4.08	0.40	0.01	273.81	163.82	159.04	164.84	229.50	47.40	208.02	219.79	203.59	234.22	366.86	182.07	140.12
-2026-12-13	9.930	2.760	27.790	2.380	0.580	0.010	229.880	161.550	104.380	186.460	233.480	49.270	211.660	214.950	211.590	169.680	341.320	176.260	139.300
+2025-12-14	11.40	3.73	29.56	4.32	0.46	0.01	291.96	176.84	168.59	167.86	231.60	47.77	209.14	222.74	204.01	232.93	396.76	196.98	151.43
+2026-12-14	10.990	3.000	30.070	2.590	0.670	0.010	247.340	174.230	113.180	188.620	235.680	49.400	212.520	217.400	212.000	169.100	367.720	190.940	150.360
 `;
 
 const DATA_MTD_REV = `
 date	dimensi	nama	rev
-2025-12-13	Channel	MyTelkomsel	26.23
-2025-12-13	Channel	DigiPOS	5.45
-2025-12-13	Channel	Others	5.91
-2025-12-13	Country	Saudi Arabia	13.12
-2025-12-13	Country	Malaysia	5.99
-2025-12-13	Country	China	4.45
-2025-12-13	Country	Singapore	4.61
-2025-12-13	Country	Japan	3.24
-2026-12-13	Channel	MyTelkomsel	26.84
-2026-12-13	Channel	DigiPOS	5.31
-2026-12-13	Channel	Others	5.57
-2026-12-13	Country	Saudi Arabia	12.04
-2026-12-13	Country	Malaysia	6.01
-2026-12-13	Country	China	4.89
-2026-12-13	Country	Singapore	4.05
-2026-12-13	Country	Japan	2.57
+2025-12-14	Channel	MyTelkomsel	28.78
+2025-12-14	Channel	DigiPOS	5.77
+2025-12-14	Channel	Others	6.40
+2025-12-14	Country	Saudi Arabia	13.96
+2025-12-14	Country	Malaysia	6.53
+2025-12-14	Country	China	4.90
+2025-12-14	Country	Singapore	5.01
+2025-12-14	Country	Japan	3.55
+2026-12-14	Channel	MyTelkomsel	29.32
+2026-12-14	Channel	DigiPOS	5.68
+2026-12-14	Channel	Others	6.06
+2026-12-14	Country	Saudi Arabia	12.99
+2026-12-14	Country	Malaysia	6.51
+2026-12-14	Country	China	5.44
+2026-12-14	Country	Singapore	4.42
+2026-12-14	Country	Japan	2.85
 `;
